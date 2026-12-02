@@ -1,0 +1,46 @@
+{
+  "name": "@argorant/piece-unlimitedemailverifier",
+  "version": "1.0.0",
+  "description": "Unlimited Email Verifier piece for Activepieces. Verify one email or a whole list. Every plan is unlimited; plans differ only in speed.",
+  "type": "commonjs",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "license": "MIT",
+  "author": "Unlimited <support@argorant.com> (https://unlimitedemailverifier.com)",
+  "homepage": "https://unlimitedemailverifier.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argorant/activepieces-piece-unlimitedemailverifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/argorant/activepieces-piece-unlimitedemailverifier/issues",
+    "email": "support@argorant.com"
+  },
+  "keywords": [
+    "activepieces",
+    "activepieces-piece",
+    "unlimited-email-verifier",
+    "email-verification",
+    "email-validation",
+    "verify-email",
+    "bulk-email-verification",
+    "list-cleaning"
+  ],
+  "dependencies": {
+    "@activepieces/pieces-common": "workspace:*",
+    "@activepieces/pieces-framework": "workspace:*",
+    "@activepieces/core-piece-types": "workspace:*",
+    "@activepieces/core-utils": "workspace:*"
+  },
+  "devDependencies": {
+    "tslib": "2.6.2",
+    "vitest": "5.0.5"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.lib.json && cp package.json dist/",
+    "bundle": "node ../../../../dist/packages/cli/src/index.js pieces bundle",
+    "lint": "eslint 'src/**/*.ts'",
+    "pack:npm": "node scripts/pack.mjs",
+    "test": "vitest run"
+  }
+}
